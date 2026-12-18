@@ -1,11 +1,11 @@
 import {loadGLTF} from "../../libs/loader.js";
 const THREE = window.MINDAR.IMAGE.THREE;
-
+//musicband.mind
 document.addEventListener('DOMContentLoaded', () => {
   const start = async() => {
     const mindarThree = new window.MINDAR.IMAGE.MindARThree({
       container: document.body,
-      imageTargetSrc: '../../assets/targets/musicband.mind',
+      imageTargetSrc: '../../assets/targets/rat.mind',
     });
     const {renderer, scene, camera} = mindarThree;
 
